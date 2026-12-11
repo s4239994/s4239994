@@ -1,36 +1,65 @@
-<h1 align="left">Hi, I build small tools that actually run <img src="https://raw.githubusercontent.com/s4239994/s4239994.github.io/main/assets/favicon.svg" width="28" align="top" alt=""></h1>
+<p align="center">
+  <img src="./assets/banner.svg" width="100%" alt="A terminal window over a midnight ocean. whoami: s4239994, Python dev in Melbourne. Motto: I read the docs so you don't have to." />
+</p>
 
-Python developer in Melbourne working on **AI workflows, NLP and data pipelines**. Every project here is real, working code with a README, a `requirements.txt` and a CI check.
+<p align="center">
+  <a href="https://s4239994.github.io/"><img src="https://img.shields.io/badge/Portfolio-s4239994.github.io-0B1424?style=for-the-badge&logo=githubpages&logoColor=7DD3FC&labelColor=070C16" alt="Portfolio site" /></a>
+  <img src="https://komarev.com/ghpvc/?username=s4239994&style=for-the-badge&color=0369a1&label=PROFILE+VIEWS" alt="Profile views" />
+</p>
 
-**Portfolio site: [s4239994.github.io](https://s4239994.github.io/)**
+<img src="./assets/h-about.svg" width="100%" alt="cat about.md" />
 
----
+I like taking a messy, real-world problem, reading everything I can find about it, and turning it into a small tool that actually runs.
 
-### ⭐ Flagship
+- 🌊 **Python developer in Melbourne**, building AI tools on real data: live UV feeds, real homepages, real Jira tickets
+- 🧠 **House rule:** models write the words, code does the maths, so nothing gets made up
+- ✅ **Every repo here runs**, has a README and passes CI on every push. Yes, I checked.
+- 🐛 **Favourite bug so far:** my sound effects only worked on Windows, so the apps crashed everywhere else. They now beep responsibly.
+- 🚧 **Currently:** building the next batch, aiming to make this list look old
 
-| | Project | What it does | Stack |
-|---|---|---|---|
-| 01 | **[signal-engine](https://github.com/s4239994/signal-engine)** | AI lead enrichment & outreach: scores companies on real public homepage signals and drafts a personalised opener, streamed live | Python · Streamlit · BeautifulSoup · Claude API |
-| 02 | **[resume-screener](https://github.com/s4239994/resume-screener)** | Matches a resume to a job description with exact + semantic skill matching and an interactive concept graph | spaCy · sentence-transformers · NetworkX |
-| 03 | **[uvos](https://github.com/s4239994/uvos)** | Live ARPANSA UV data plus dermatological burn-time math: minutes until you burn, for your skin type, in your city | Streamlit · SQLite · Claude API |
+<img src="./assets/h-projects.svg" width="100%" alt="ls ~/projects" />
 
-### More projects
+<p align="center">
+  <a href="https://github.com/s4239994/signal-engine"><img src="./assets/card-signal-engine.svg" width="49%" alt="Signal Engine" /></a>
+  <a href="https://github.com/s4239994/resume-screener"><img src="./assets/card-resume-screener.svg" width="49%" alt="Resume Screener" /></a>
+  <a href="https://github.com/s4239994/uvos"><img src="./assets/card-uvos.svg" width="49%" alt="uvos" /></a>
+  <a href="https://github.com/s4239994/support-bot"><img src="./assets/card-support-bot.svg" width="49%" alt="Support Bot" /></a>
+  <a href="https://github.com/s4239994/voice-meeting-summarizer"><img src="./assets/card-voice-meeting-summarizer.svg" width="49%" alt="Meeting Summarizer" /></a>
+  <a href="https://github.com/s4239994/shipped"><img src="./assets/card-shipped.svg" width="49%" alt="Shipped" /></a>
+  <a href="https://github.com/s4239994/web-scraper-pipeline"><img src="./assets/card-web-scraper-pipeline.svg" width="49%" alt="Web Scraper Pipeline" /></a>
+  <a href="https://github.com/s4239994/invoice-generator"><img src="./assets/card-invoice-generator.svg" width="49%" alt="Invoice Generator" /></a>
+  <a href="https://github.com/s4239994/portfolio-site"><img src="./assets/card-portfolio-site.svg" width="49%" alt="Portfolio Site" /></a>
+</p>
 
-| | Project | What it does | Stack |
-|---|---|---|---|
-| 04 | **[support-bot](https://github.com/s4239994/support-bot)** | Support chatbot on a free local model, with sentiment detection and human hand-off | Ollama · Streamlit |
-| 05 | **[voice-meeting-summarizer](https://github.com/s4239994/voice-meeting-summarizer)** | Meeting audio to transcript, summary and action items, fully offline | faster-whisper · Transformers |
-| 06 | **[vibe-check](https://github.com/s4239994/vibe-check)** | Blunt AI verdict on a careers page's corporate-speak, quoting their own words | BeautifulSoup · Claude API |
-| 07 | **[shipped](https://github.com/s4239994/shipped)** | Jira ticket history to a Wrapped-style sprint recap that never invents a number | pandas · Claude API |
+<img src="./assets/h-stack.svg" width="100%" alt="which tools" />
 
-### Tools & utilities
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,pytorch,sqlite,html,css,git,github,githubactions,vscode&theme=dark&perline=9" alt="Python, PyTorch, SQLite, HTML, CSS, Git, GitHub, GitHub Actions, VS Code" />
+</p>
 
-| | Project | What it does |
-|---|---|---|
-| 08 | [web-scraper-pipeline](https://github.com/s4239994/web-scraper-pipeline) | Streaming scrape → clean → store, with robots.txt compliance |
-| 09 | [invoice-generator](https://github.com/s4239994/invoice-generator) | Billable work to PDF invoices with tax, discounts and late fees |
-| 10 | [portfolio-site](https://github.com/s4239994/portfolio-site) | Static site generator with optional headless CMS, auto-deployed |
+<p align="center">
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit" />
+  <img src="https://img.shields.io/badge/Claude_API-D97757?style=flat-square&logo=claude&logoColor=white" alt="Claude API" />
+  <img src="https://img.shields.io/badge/spaCy-09A3D5?style=flat-square&logo=spacy&logoColor=white" alt="spaCy" />
+  <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face" />
+  <img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="pandas" />
+  <img src="https://img.shields.io/badge/Ollama-111111?style=flat-square&logo=ollama&logoColor=white" alt="Ollama" />
+</p>
 
----
+<img src="./assets/h-stats.svg" width="100%" alt="git log --stat" />
 
-<sub>Python · Streamlit · Claude API · spaCy · Whisper · SQLite · GitHub Actions</sub>
+<p align="center">
+  <img height="165" src="https://streak-stats.demolab.com?user=s4239994&hide_border=true&background=0B1424&stroke=1E293B&ring=7DD3FC&fire=38BDF8&currStreakNum=F0F9FF&sideNums=F0F9FF&currStreakLabel=BAE6FD&sideLabels=94A3B8&dates=64748B" alt="GitHub streak" />
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/s4239994/s4239994/output/ocean-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/s4239994/s4239994/output/ocean-snake.svg" />
+    <img alt="A sea snake swimming through my contribution graph" src="https://raw.githubusercontent.com/s4239994/s4239994/output/ocean-snake-dark.svg" />
+  </picture>
+</p>
+
+<img src="./assets/footer.svg" width="100%" alt="" />
+
+<!-- Assets are generated by scripts/make_assets.py (python scripts/make_assets.py assets). Add a project to PROJECTS there, re-run, and link its card above. -->
