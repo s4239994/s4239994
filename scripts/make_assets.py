@@ -273,12 +273,9 @@ if __name__ == "__main__":
     (OUT / "banner.svg").write_text(banner(), encoding="utf8")
     for slug, label, comment in [
         ("about", "cat about.md", "# who's behind the keyboard"),
-        ("projects", "ls ~/projects", "# more on the way"),
         ("stack", "which tools", "# what I reach for"),
         ("stats", "git log --stat", "# the receipts"),
     ]:
         (OUT / f"h-{slug}.svg").write_text(header(slug, label, comment), encoding="utf8")
-    for p in PROJECTS:
-        (OUT / f"card-{p[0]}.svg").write_text(card(*p), encoding="utf8")
     (OUT / "footer.svg").write_text(footer(), encoding="utf8")
     print("wrote", len(list(OUT.glob("*.svg"))), "svgs")
