@@ -9,18 +9,16 @@
 
 <img src="./assets/h-about.svg" width="100%" alt="cat about.md" />
 
-I like taking a messy, real-world problem, reading everything I can find about it, and turning it into a small tool that actually runs.
+Python developer in Melbourne. I build on data most people scroll past: live UV readings, company homepages, years of old Jira tickets.
 
-- 🌊 **Python developer in Melbourne**, building AI tools on real data: live UV feeds, real homepages, real Jira tickets
-- 🧠 **House rule:** models write the words, code does the maths, so nothing gets made up
-- ✅ **Every repo here runs**, has a README and passes CI on every push. Yes, I checked.
-- 🐛 **Favourite bug so far:** my sound effects only worked on Windows, so the apps crashed everywhere else. They now beep responsibly.
-- 🚧 **Currently:** building the next batch, aiming to make this list look old
+When AI is in the loop, it writes the sentences but never the numbers. Those come from code you can check.
+
+Lately I've been taking apart the tools I lean on. First up: Redis, rebuilt from scratch in Java.
 
 <img src="./assets/h-stack.svg" width="100%" alt="which tools" />
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py,pytorch,sqlite,html,css,git,github,githubactions,vscode&theme=dark&perline=9" alt="Python, PyTorch, SQLite, HTML, CSS, Git, GitHub, GitHub Actions, VS Code" />
+  <img src="https://skillicons.dev/icons?i=py,java,pytorch,sqlite,html,css,git,github,githubactions,vscode&theme=dark&perline=10" alt="Python, Java, PyTorch, SQLite, HTML, CSS, Git, GitHub, GitHub Actions, VS Code" />
 </p>
 
 <p align="center">
